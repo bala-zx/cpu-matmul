@@ -1,4 +1,4 @@
-# ai-math
+# cpu-matmul
 
 a step-by-step c++ matrix multiplication engine demonstrating how ai inference runtimes (like llama.cpp) optimize performance on standard cpus.
 
